@@ -1,0 +1,138 @@
+.car--ousel img {
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    height:750px;
+    text-align:center;
+    object-fit: cover;
+
+    opacity: 1.0; /* Set the opacity to make the image semi-transparent */
+    filter: brightness(40%); /* Adjust the brightness for a light black theme */
+
+}
+  .img_button{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:7px;
+    cursor:pointer;
+    margin-top: 20px; /* Adjust the margin as needed */
+
+}
+
+.img_button button{
+  width:157px;
+  height:58px;
+  outline:none;
+  border: 1px solid #7a7a7a;
+  border-radius:5px;
+  color:#515151;
+  font-size:18px;
+  font-weight:500;
+  background: white;
+  cursor:pointer;
+  margin: 0 10px; /* Adjust the button spacing as needed */
+
+}
+.img_button button:active{
+  background: #f3f3f3;
+}
+
+.hero-btn{
+  border: 1px solid #6ed6ef !important;
+  border-radius: 4px !important;
+  font-size: 20px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-btn-primary{
+  background: #0d9fc7 !important;
+  color: #fff !important;
+}
+
+.hero-btn-secondary{
+  background: #fff !important;
+  color: #0f708f !important;
+}
+
+.hero-btn-primary:hover{
+  background: #0a88ab !important;
+  border-color: #54c8e6 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(9, 145, 182, 0.35);
+}
+
+.hero-btn-secondary:hover{
+  background: #0f708f !important;
+  color: #fff !important;
+  border-color: #0f708f !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+ 
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(920px, 92vw);
+  text-align: center;
+  z-index: 2;
+}
+.carousel-caption h1{
+  font-size: 4.1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+
+}
+.carousel-caption p{ 
+  font-weight: 500;
+  font-size:1.7rem;
+  line-height: 1.7;
+  max-width: 760px;
+  margin: 0 auto;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+
+}
+
+
+
+
+.carousel-control-prev-icon{
+  background-color: #eadcdc;
+  border-radius: 50%;
+  
+}
+.carousel-control-next-icon{
+  background-color: #eadcdc;
+  border-radius: 50%;
+  
+}
+
+@media (max-width: 992px){
+  .car--ousel img{
+    height: 620px;
+  }
+
+  .carousel-caption h1{
+    font-size: 2.6rem;
+  }
+
+  .carousel-caption p{
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 768px){
+  .car--ousel img{
+    height: 520px;
+  }
+
+  .img_button button{
+    width: 132px;
+    height: 48px;
+    font-size: 16px;
+  }
+}

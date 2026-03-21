@@ -1,0 +1,70 @@
+.about_part{
+   display:flex;
+   align-items: center;
+   gap:50px;
+   margin-left: 5rem;
+   margin-right: 5rem;
+}
+
+.left_part{
+    margin-top:7rem;
+}
+
+#part1{
+    width:180px;
+    height:35px;
+    border:none;
+    font-size: 18px;
+    background-color: rgb(23, 129, 153);
+    border-radius: 32px;
+    color:white;
+
+}
+
+#heading{
+    color:rgb(23, 129, 153);
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+#para2{
+    text-align: justify;
+    font-weight: 600;
+}
+.section-pill{
+    width:180px;
+    height:35px;
+    border:none;
+    font-size: 18px;
+    background-color: rgb(23, 129, 153);
+    border-radius: 32px;
+    color:white;
+}
+
+.about-heading{
+    color:rgb(23, 129, 153);
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.about-para{
+    text-align: justify;
+    font-weight: 600;
+}
+
+
+.button{
+    width:157px;
+    height:58px;
+    outline:none;
+    border: 1px solid #7a7a7a;
+    border-radius:5px;
+    color:#515151;
+    font-size:15px;
+    font-weight:500;
+    background: white;
+    cursor:pointer;
+}
+.button:active{
+    background: #f3f3f3;
+}

@@ -1,0 +1,25 @@
+.que-ans-div{
+    margin-bottom: 15px;
+}
+
+
+
+.que-div{
+    background-color: rgb(23, 129, 153);;
+    color:white;
+    border-radius: 4px;
+    padding-top: 11px;
+    height:50px;
+    font-weight: 500;
+    margin-bottom: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+
+.ans-div{
+    margin-bottom: 10px;
+    border:0.5px solid;
+    padding-left: 10px;
+    padding-right: 10px;
+}

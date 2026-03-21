@@ -1,0 +1,69 @@
+.list-div{
+    list-style:georgian;
+}
+
+.About-about{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:2%;
+    margin-bottom: 50px;
+}
+
+#about{
+    text-align: center;
+    width:180px;
+    height:35px;
+    border:none;
+    padding-top: 4px;
+    font-size: 18px;
+    background-color:rgb(23, 129, 153);
+
+    border-radius: 32px;
+    color:white;
+}
+
+.about-left{
+    width:35%;
+}
+
+.about-left img{
+    border-radius: 5px;
+    width:100%;
+    margin-bottom: 15px;
+}
+
+.about-left-iconDiv{
+    padding:30px;
+    color:rgb(23, 129, 153);
+    background-color: rgb(229, 241, 245);
+    border-radius: 5px;
+}
+
+.about-right{
+    width:45%;
+}
+
+.about-right h1{
+    font-weight: 600;
+    color:rgb(23, 129, 153);
+}
+
+.about-icon{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:50px;
+    margin-right: 16rem;
+}
+
+
+
+.list-div{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:2%;}
+
+

@@ -1,0 +1,15 @@
+.service-topic{
+    background-color: rgb(23, 129, 153);
+}
+
+
+.service-heading{
+    font-weight: bold;
+    color:rgb(23, 129, 153);
+}
+
+.service-btn{
+    color:white;
+    font-size: 18px;
+    background-color: rgb(23, 129, 153) ;
+}

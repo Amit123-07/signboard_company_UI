@@ -1,0 +1,23 @@
+.para-Head{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 90px;;
+}
+.para-para{
+    text-align: center; 
+    width:180px;
+    height:35px;
+    border:none;
+    padding-top: 4px;
+    font-size: 18px;
+    background-color:rgb(23, 129, 153);
+
+    border-radius: 32px;
+    color:white;
+}
+
+.head-head{
+    font-weight: 600;
+    color:rgb(23, 129, 153);
+}

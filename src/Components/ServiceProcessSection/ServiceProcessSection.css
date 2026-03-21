@@ -1,0 +1,35 @@
+.process{
+    margin-top: 70px;
+    padding:30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.process1{
+    height:35px;
+    width:200px;
+
+}
+
+.process-list{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-around;
+    margin-top: 50px;
+    
+}
+
+.process-item{
+    width:25%;
+    text-align: center;
+    color: white;
+}
+
+
+
+
+.process{
+    background-color: rgb(23, 129, 153);
+}

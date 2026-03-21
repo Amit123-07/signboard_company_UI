@@ -1,0 +1,34 @@
+.faq{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.faq1{
+    width:60%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.faq2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+}
+
+.faq-left{
+    width:40%;
+}
+
+.faq-right{
+    width:60%;
+}
+
+.faq2 img{
+    width:35rem;
+    height:35rem;
+}

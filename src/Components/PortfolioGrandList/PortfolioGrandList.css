@@ -1,0 +1,14 @@
+.List{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.list-button{
+    padding:15px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+    background-color: rgba(160, 245, 238, 0.782);
+}

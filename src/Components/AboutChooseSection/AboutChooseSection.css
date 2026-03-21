@@ -1,0 +1,115 @@
+.choose{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:2%;
+    margin-top: 100px;
+    background-color: rgb(229, 241, 245);
+    padding-bottom: 50px;
+
+}
+
+.left-choose{
+    width:40%;
+}
+
+.right-choose{
+    width:40%;
+}
+
+.circle1{
+    align-self: center;
+    margin-left:120px ;
+    background-color: rgb(0, 157, 255);
+    width:260px;
+    height:260px;
+    border-radius: 50%;
+    
+}
+.cir{
+    background-color: white;
+    width:240px;
+    height:240px;
+    border-radius: 50%;
+    
+}
+
+.left-choose-circle {
+    margin-top: 50px;
+    position: relative;
+    align-content: center;
+    width: 500px; /* Or specify a specific width */
+    height: 500px; /* Or specify a specific height */
+}
+
+.cir {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Add other styling as needed */
+}
+
+.cir:hover{
+    width:270px;
+    height:270px;
+    background-color:rgb(0, 157, 255);
+    color:white;
+    font-size: 20px;
+    transition-duration: 0.5s;
+}
+
+.cir h1{
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.circle1 {
+    top: 0;
+    left: 0;
+}
+
+.circle2 {
+    top: 25%;
+    right: -30%;
+    transform: translate(-50%, -50%);
+}
+
+.circle3 {
+    top: 30%;
+    left: -10%;
+}
+
+.circle4 {
+    top: 55%;
+    right: -10%;
+    
+}
+
+/* right section styling */
+
+
+.choose1{
+    text-align: center;
+    width:180px;
+    height:35px;
+    border:none;
+    padding-top: 4px;
+    font-size: 18px;
+    background-color:rgb(23, 129, 153);
+
+    border-radius: 32px;
+    color:white;
+}
+
+.choose-h{
+    font-weight: 600;
+    color:rgb(23, 129, 153);
+}
+
+.choose-para{
+    text-align: justify;
+    color:rgb(57, 53, 53);
+    font-weight: 550;
+}

@@ -1,0 +1,98 @@
+.fun {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+  }
+  
+.funfact{
+    
+    text-align: center;
+    margin-top: 40px;
+    width:80%;
+    background-color: rgba(251, 252, 252, 0.892);
+
+}
+
+.funfact p{
+    text-align: justify;
+}
+
+
+
+
+
+#Button{
+    width:180px;
+    height:35px;
+    border:none;
+    font-size: 18px;
+    background-color: rgb(20, 117, 235);
+    border-radius: 32px;
+    color:white;
+    align-self: center;
+    margin-bottom: 35px;
+    margin-top: 35px;
+    font-weight: bold;
+
+}
+
+#Head{
+    color:rgb(20, 117, 235);
+    font-size: 2.3rem;
+    font-weight: bold;
+}
+
+
+
+
+/* Crads style section */
+
+.funCard{
+    display:flex;
+    align-items: center;
+    gap:3rem;
+    margin-left: 2rem;
+    margin-top: 2rem;
+    margin-right: 2rem;
+}
+ 
+.Card-img-top{
+    align-self: center;
+    border: solid 18px white;
+    border-radius: 50%;
+    width:100px;
+    height:100px;
+}
+
+.Card{
+    background-color: rgba(157, 182, 193, 0.231);
+    border:none;
+    
+}
+
+.Card:hover{
+    background-color: blue;
+    color:white;
+    transition-duration: 0.9s;
+}
+
+.Card-title{
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+
+.Card p{
+    text-align: center;
+    margin-top:40px;
+    font-weight: bold;
+    color:rgb(151, 149, 147);
+}
+
+.Card h5{
+    font-weight: bold;
+    font-size: 40px;
+}
+/* /-----------/ */

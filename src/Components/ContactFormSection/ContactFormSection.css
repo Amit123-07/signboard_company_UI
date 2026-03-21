@@ -1,0 +1,47 @@
+.formSection{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-around;
+    color:rgb(19, 157, 188);
+    margin-bottom: 70px;
+    
+}
+
+.form{
+    width:40%;
+    height:80%;
+    padding:55px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+
+.formData{
+     display:flex;
+     flex-direction:row;
+     align-items: center;
+     gap:40px;
+}
+
+.form img{
+    width:75px;
+    height:80px;
+}
+
+.formData input{
+    margin-bottom: 15px;
+    width:115%;
+    background-color: rgb(204, 231, 222);
+    border:none;
+    border-radius: 5px;
+}
+p{
+    font-weight: 600;
+}
+
+textarea{
+    background-color:rgb(204, 231, 222) ;
+    border:2px solid rgb(204, 231, 222) ;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}

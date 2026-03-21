@@ -1,0 +1,10 @@
+.about-para h5{
+     font-size: 1.25rem;
+    color:rgb(23, 129, 153);
+}
+
+.about-para p{
+    text-align: justify;
+    color:rgb(57, 53, 53);
+    font-weight: 550;
+}

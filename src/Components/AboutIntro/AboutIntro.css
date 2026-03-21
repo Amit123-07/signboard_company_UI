@@ -1,0 +1,143 @@
+.about-section{
+  background-color: rgb(31, 174, 206);
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap:10%;
+  height:85vh;
+  margin-bottom: 50px;
+
+}
+
+.left-section{
+  width:50%;
+  color:white;
+  margin-left: -50px;
+}
+
+.left-section h1{
+  font-size: 70px;
+  font-weight: 600;
+  
+}
+
+#left-para{
+  margin-top: 20px;
+  text-align: justify;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.right-section{
+  width:40%;
+}
+
+.right-section img{
+  height:55vh;
+  width:43vb;
+  align-self: center;
+}
+
+.right-section p{
+  background-color: rgb(16, 142, 170);
+  display:inline;
+  font-weight: 500;
+  padding:10px;
+  border:solid 1px white;
+  border-radius: 30px;
+  color:white;
+
+}
+
+.right-section {
+  position: relative;
+  width: fit-content;
+}
+
+
+
+.image-section img {
+  max-width: 100%;
+  height: auto;
+}
+
+.right-section p {
+  position: absolute;
+  text-align: center;
+}
+
+.p1 {
+  top: 5%;
+  left: 10%;
+  transform: translateX(-50%);
+}
+
+.p2 {
+  top: 45%;
+  left: 100%;
+  transform: translateY(-50%);
+}
+
+.p3 {
+  top: 50%;
+  left: 0%;
+  transform: translateX(-50%);
+}
+
+.p4 {
+  bottom: 0%;
+  right: -10%;
+  transform: translateY(50%);
+}
+
+/* left section styling */
+
+p.special{
+  background-color: white;
+  display:inline;
+  font-weight: 500;
+  padding:10px;
+  border:solid 1px rgb(175, 175, 180);
+  border-radius: 30px;
+  color:rgb(7, 138, 158);
+
+}
+
+.left-section{
+  color:white;
+  margin-left: -50px;
+}
+
+.left-section h1{
+  font-size: 70px;
+  font-weight: 600;
+  
+}
+
+#left-para{
+  margin-top: 20px;
+  text-align: justify;
+}
+
+button{
+    width:150px;
+    height:48px;
+    outline:none;
+    border: 1px solid white;
+    border-radius:5px;
+    color:white;
+    font-size:18px;
+    font-weight:500;
+    background: rgb(23, 129, 153);
+    cursor:pointer;
+  }
